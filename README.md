@@ -1,4 +1,4 @@
-### Hi there 👋, I'm Pat!
+### Hi there 👋, I'm Patrick!
 
 <!--[![](https://img.shields.io/badge/📄resume-gray?&style=for-the-badge)]()-->
 
